@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+    <header class="absolute inset-x-0 top-0 z-50 sticky ">
+        <nav aria-label="Global" class="flex items-center justify-between p-6 lg:px-8 bg-white">
+            <div class="flex lg:flex-1">
+                <a href="#" class="-m-1.5 p-1.5">
+                    <h2 class="text-2xl font-bold text-[var(--mainColor)]">Delicious Bites</h2>
+                </a>
+            </div>
+            <div class="flex lg:hidden">
+                <button type="button" command="show-modal" commandfor="mobile-menu"
+                    class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-200">
+                    <span class="sr-only">Open main menu</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon"
+                        aria-hidden="true" class="size-6">
+                        <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </div>
+            <div class="hidden lg:flex lg:gap-x-12">
+                <a href="/home.html" class="text-sm/6 font-semibold hover:text-[var(--mainColor)] text-gray-700">Home</a>
+                <a href="/products.html"
+                    class="text-sm/6 font-semibold hover:text-[var(--mainColor)] text-gray-700">Product</a>
+                <a href="/about.html" class="text-sm/6 font-semibold hover:text-[var(--mainColor)] border-b-4 border-[var(--mainColor)] text-gray-700">About</a>
+                <a href="/contact.html" class="text-sm/6 font-semibold hover:text-[var(--mainColor)] text-gray-700">Contact</a>
+            </div>
+
+        </nav>
+        <el-dialog>
+            <dialog id="mobile-menu" class="backdrop:bg-transparent lg:hidden">
+                <div tabindex="0" class="fixed inset-0 focus:outline-none">
+                    <el-dialog-panel
+                        class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-gray-900 p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-100/10">
+                        <div class="flex items-center justify-between">
+                            <a href="#" class="-m-1.5 p-1.5">
+                                <h1 class="text-2xl font-bold text-[var(--mainColor)]">Delicious Bites</h1>
+                                <!-- <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500" alt="" class="h-8 w-auto" /> -->
+                            </a>
+                            <button type="button" command="close" commandfor="mobile-menu"
+                                class="-m-2.5 rounded-md p-2.5 text-gray-200">
+                                <span class="sr-only">Close menu</span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    data-slot="icon" aria-hidden="true" class="size-6">
+                                    <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="mt-6 flow-root">
+                            <div class="-my-6 divide-y divide-white/10">
+                                <div class="space-y-2 py-6">
+                                    <a href="/home.html"
+                                        class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">Home</a>
+                                    <a href="/products.html"
+                                        class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">Product</a>
+                                    <a href="/about.html"
+                                        class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white border-b-4 border-[var(--mainColor)]  hover:bg-white/5">About</a>
+                                    <a href="/contact.html"
+                                        class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">Contact</a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </el-dialog-panel>
+                </div>
+            </dialog>
+        </el-dialog>
+    </header>
+
+    <div class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-3xl md:text-4xl font-playfair font-bold mb-4">About Us
+            </h1>
+            <p class="font-inter max-w-2xl mx-auto">Learn more about our passion for quality food and beverage products.
+
+            </p>
+        </div>
+    </div>
+
+
+    <div class="story  m-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-center">
+            <div class="col">
+                <h1 class="text-4xl font-semibold text-center pt-3 text-black m-3"><span
+                        class="text-[var(--mainColor)] ">Our</span>
+                    Story</h1>
+                <p class="m-3">Delicious Bites was founded in 2010 with a simple mission: to create exceptional food and
+                    beverage products using high-quality ingredients and traditional techniques.
+                </p>
+                <p class="m-3">TWhat began as a small operation in a home kitchen has grown into a beloved brand known
+                    for its commitment to quality, sustainability, and incredible flavors.
+                </p>
+                <p class="m-3">Today, we continue to handcraft our products in small batches, ensuring that each item
+                    meets our exacting standards before it reaches your table.
+                </p>
+
+            </div>
+            <div class="col">
+                <img src="/assets/story2.jpg" class="w-full  object-cover rounded-md mb-4" alt="" loading="lazy">
+            </div>
+        </div>
+    </div>
+
+
+    <section class="py-16 bg-orange-100">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-playfair font-bold mb-6"><span class="text-burgundy">Our</span> Mission</h2>
+            <p class="font-inter text-gray-700 mb-8 max-w-3xl mx-auto text-lg">We believe that good food brings people
+                together and nourishes both body and soul. Our mission is to create products that delight the senses,
+                support sustainable food systems, and celebrate the rich traditions of culinary craftsmanship.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div
+                        class="h-16 w-16 bg-[var(--mainColor)] rounded-full flex items-center justify-center text-white mx-auto mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                            fill="#D9D9D9">
+                            <path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-playfair text-xl font-semibold mb-3">Quality Ingredients</h3>
+                    <p class="font-inter text-gray-600">We source the finest ingredients from trusted suppliers who
+                        share our commitment to quality and sustainability.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div
+                        class="h-16 w-16 bg-[var(--mainColor)] rounded-full flex items-center justify-center text-white mx-auto mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                            fill="#D9D9D9">
+                            <path d="M382-320 155-547l57-57 170 170 366-366 57 57-423 423ZM200-160v-80h560v80H200Z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-playfair text-xl font-semibold mb-3">Traditional Methods</h3>
+                    <p class="font-inter text-gray-600">We honor time-tested techniques and methods that bring out the
+                        best flavors and textures in our products.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div
+                        class="h-16 w-16 bg-[var(--mainColor)] rounded-full flex items-center justify-center text-white mx-auto mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                            fill="#D9D9D9">
+                            <path
+                                d="M480-80q-82 0-155-31.5t-127.5-86Q143-252 111.5-325T80-480q0-83 31.5-155.5t86-127Q252-817 325-848.5T480-880q83 0 155.5 31.5t127 86q54.5 54.5 86 127T880-480q0 82-31.5 155t-86 127.5q-54.5 54.5-127 86T480-80Zm0-82q26-36 45-75t31-83H404q12 44 31 83t45 75Zm-104-16q-18-33-31.5-68.5T322-320H204q29 50 72.5 87t99.5 55Zm208 0q56-18 99.5-55t72.5-87H638q-9 38-22.5 73.5T584-178ZM170-400h136q-3-20-4.5-39.5T300-480q0-21 1.5-40.5T306-560H170q-5 20-7.5 39.5T160-480q0 21 2.5 40.5T170-400Zm216 0h188q3-20 4.5-39.5T580-480q0-21-1.5-40.5T574-560H386q-3 20-4.5 39.5T380-480q0 21 1.5 40.5T386-400Zm268 0h136q5-20 7.5-39.5T800-480q0-21-2.5-40.5T790-560H654q3 20 4.5 39.5T660-480q0 21-1.5 40.5T654-400Zm-16-240h118q-29-50-72.5-87T584-782q18 33 31.5 68.5T638-640Zm-234 0h152q-12-44-31-83t-45-75q-26 36-45 75t-31 83Zm-200 0h118q9-38 22.5-73.5T376-782q-56 18-99.5 55T204-640Z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-playfair text-xl font-semibold mb-3">Sustainability</h3>
+                    <p class="font-inter text-gray-600">We're committed to environmentally responsible practices
+                        throughout our supply chain and operations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="our_team container text-center my-5">
+        <h3 class="font-playfair text-3xl font-semibold mb-3"><span class="text-[var(--mainColor)]"> Our </span> Team
+        </h3>
+        <div class="row card grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="text-center">
+                <div class="relative w-48 h-48 mx-auto rounded-full overflow-hidden mb-4"><img
+                        src="/assets/person1.jpg" alt=""
+                        class="w-full h-full object-cover"></div>
+                <h3 class="font-playfair text-xl font-semibold">Emily Chen</h3>
+                <p class="font-inter text-burgundy mb-2">Founder &amp; Head Chef</p>
+                <p class="font-inter text-gray-600 max-w-xs mx-auto">Emily's passion for artisanal food led her to
+                    create Delicious Bites after years in the culinary industry.</p>
+            </div>
+            <div class="text-center">
+                <div class="relative w-48 h-48 mx-auto rounded-full overflow-hidden mb-4"><img
+                        src="/assets/person2.jpg" alt=""
+                        class="w-full h-full object-cover"></div>
+                <h3 class="font-playfair text-xl font-semibold">Marcus Johnson</h3>
+                <p class="font-inter text-burgundy mb-2">Operations Director</p>
+                <p class="font-inter text-gray-600 max-w-xs mx-auto">Marcus ensures all our products are crafted to perfection and delivered fresh to your doorstep.</p>
+            </div>
+            <div class="text-center">
+                <div class="relative w-48 h-48 mx-auto rounded-full overflow-hidden mb-4"><img
+                        src="/assets/person3.jpg" alt=""
+                        class="w-full h-full object-cover"></div>
+                <h3 class="font-playfair text-xl font-semibold">Sophia Rodriguez</h3>
+                <p class="font-inter text-burgundy mb-2">Product Developer</p>
+                <p class="font-inter text-gray-600 max-w-xs mx-auto">Sophia combines traditional recipes with innovative techniques to create our unique product line.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <footer class="bg-gray-900 text-white p-5 pt-12 pb-8 ">
+        <div class="container mx-auto py-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-50">
+                <div class="col">
+                    <h2 class="font-playfair text-xl font-bold mb-4">Delicious Bites</h2>
+                    <p class="font-inter text-gray-300 mb-4">Premium food and beverage products with quality ingredients
+                        and exceptional taste.</p>
+                </div>
+                <div class="col">
+                    <h2 class="font-playfair text-xl font-bold mb-4">Quick links</h2>
+                    <ul class="space-y-2 font-inter ">
+                        <li class="hover:text-[var(--mainColor)]"><a href="/products.html">Products</a></li>
+                        <li class="hover:text-[var(--mainColor)]"><a href="/about.html">About Us</a></li>
+                        <li class="hover:text-[var(--mainColor)]"><a href="/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <h2 class="font-playfair text-xl font-bold mb-4">Contact Us</h2>
+                    <div class="font-inter text-gray-300 not-italic mb-4">
+                        <p>123 Flavor Street</p>
+                        <p>Taste City, TC 12345</p>
+                        <p>Email: info@deliciousbites.com</p>
+                        <p>Phone: (123) 456-7890</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr class="my-4 border-gray-700">
+        <p class="text-center pt-5">&copy; 2023 Online Shop for Food & Beverage</p>
+    </footer>
+</body>
+
+</html>

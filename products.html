@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <header class="absolute inset-x-0 top-0 z-50 sticky ">
+        <nav aria-label="Global" class="flex items-center justify-between p-6 lg:px-8 bg-white">
+            <div class="flex lg:flex-1">
+                <a href="#" class="-m-1.5 p-1.5">
+                    <h2 class="text-2xl font-bold text-[var(--mainColor)]">Delicious Bites</h2>
+                </a>
+            </div>
+            <div class="flex lg:hidden">
+                <button type="button" command="show-modal" commandfor="mobile-menu"
+                    class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-200">
+                    <span class="sr-only">Open main menu</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon"
+                        aria-hidden="true" class="size-6">
+                        <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </div>
+            <div class="hidden lg:flex lg:gap-x-12">
+                <a href="/home.html"
+                    class="text-sm/6 font-semibold hover:text-[var(--mainColor)] text-gray-700">Home</a>
+                <a href="/products.html"
+                    class="text-sm/6 font-semibold hover:text-[var(--mainColor)] border-b-4 border-[var(--mainColor)]  text-gray-700">Product</a>
+                <a href="/about.html"
+                    class="text-sm/6 font-semibold hover:text-[var(--mainColor)] text-gray-700">About</a>
+                <a href="/contact.html"
+                    class="text-sm/6 font-semibold hover:text-[var(--mainColor)] text-gray-700">Contact</a>
+            </div>
+
+        </nav>
+        <el-dialog>
+            <dialog id="mobile-menu" class="backdrop:bg-transparent lg:hidden">
+                <div tabindex="0" class="fixed inset-0 focus:outline-none">
+                    <el-dialog-panel
+                        class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-gray-900 p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-100/10">
+                        <div class="flex items-center justify-between">
+                            <a href="#" class="-m-1.5 p-1.5">
+                                <h1 class="text-2xl font-bold text-[var(--mainColor)]">Delicious Bites</h1>
+                                <!-- <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500" alt="" class="h-8 w-auto" /> -->
+                            </a>
+                            <button type="button" command="close" commandfor="mobile-menu"
+                                class="-m-2.5 rounded-md p-2.5 text-gray-200">
+                                <span class="sr-only">Close menu</span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    data-slot="icon" aria-hidden="true" class="size-6">
+                                    <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="mt-6 flow-root">
+                            <div class="-my-6 divide-y divide-white/10">
+                            <div class="-my-6 divide-y divide-white/10">
+                                <div class="space-y-2 py-6">
+                                    <a href="/home.html"
+                                        class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">Home</a>
+                                    <a href="/products.html"
+                                        class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white  border-b-4 border-[var(--mainColor)] hover:bg-white/5">Product</a>
+                                    <a href="/about.html"
+                                        class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white   hover:bg-white/5">About</a>
+                                    <a href="/contact.html"
+                                        class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-white hover:bg-white/5">Contact</a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </el-dialog-panel>
+                </div>
+            </dialog>
+        </el-dialog>
+    </header>
+
+    <div class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-3xl md:text-4xl font-playfair font-bold mb-4">Our Products</h1>
+            <p class="font-inter max-w-2xl mx-auto">Discover our selection of premium food and beverage products,
+                crafted with care using the finest ingredients.</p>
+        </div>
+    </div>
+
+    <div class="bg-gray-100 py-6">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap justify-center gap-3">
+                <button class="px-4 py-2 rounded-full font-inter text-sm bg-white text-gray-700 hover:bg-gray-200"
+                    onclick="filterProducts('all')" id="all">All</button>
+                <button class="px-4 py-2 rounded-full font-inter text-sm bg-white text-gray-700 hover:bg-gray-200"
+                    onclick="filterProducts('beverages')">Beverages</button>
+                <button class="px-4 py-2 rounded-full font-inter text-sm bg-white text-gray-700 hover:bg-gray-200"
+                    onclick="filterProducts('bakery')">Bakery</button>
+                <button class="px-4 py-2 rounded-full font-inter text-sm bg-white text-gray-700 hover:bg-gray-200"
+                    onclick="filterProducts('pantry')">Pantry</button>
+                <button class="px-4 py-2 rounded-full font-inter text-sm bg-white text-gray-700 hover:bg-gray-200"
+                    onclick="filterProducts('dairy')">Dairy</button>
+            </div>
+        </div>
+    </div>
+
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div id="product" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white p-5 pt-12 pb-8 ">
+        <div class="container mx-auto py-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-50">
+                <div class="col">
+                    <h2 class="font-playfair text-xl font-bold mb-4">Delicious Bites</h2>
+                    <p class="font-inter text-gray-300 mb-4">Premium food and beverage products with quality ingredients
+                        and exceptional taste.</p>
+                </div>
+                <div class="col">
+                    <h2 class="font-playfair text-xl font-bold mb-4">Quick links</h2>
+                    <ul class="space-y-2 font-inter ">
+                        <li class="hover:text-[var(--mainColor)]"><a href="/products.html">Products</a></li>
+                        <li class="hover:text-[var(--mainColor)]"><a href="/about.html">About Us</a></li>
+                        <li class="hover:text-[var(--mainColor)]"><a href="/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <h2 class="font-playfair text-xl font-bold mb-4">Contact Us</h2>
+                    <div class="font-inter text-gray-300 not-italic mb-4">
+                        <p>123 Flavor Street</p>
+                        <p>Taste City, TC 12345</p>
+                        <p>Email: info@deliciousbites.com</p>
+                        <p>Phone: (123) 456-7890</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr class="my-4 border-gray-700">
+        <p class="text-center pt-5">&copy; 2023 Online Shop for Food & Beverage</p>
+    </footer>
+    <script>
+
+        const data = [
+            { title: "Organic Coffee Blend", category: "beverages", description: "A rich and flavorful coffee blend made from organic beans.", img_url: "/assets/Organic Coffee Blend.jpg", price: "$12.99" },
+            {
+                title: "Premium Honey Collection", category: "Pantry", description: "Pure, raw honey harvested from sustainable apiaries, perfect for tea, baking, or straight from the jar.",
+                img_url: "/assets/Premium Honey Collection.jpg", price: "$12.99"
+            },
+            {
+                title: "Gourmet Pasta Sauce", category: "Pantry", description: "Slow-simmered tomato sauce made with heirloom tomatoes, fresh herbs, and extra virgin olive oil.",
+                img_url: "/assets/Gourmet Pasta Sauce.jpg", price: "$9.99"
+            },
+            {
+                title: "Cold-Pressed Juice", category: "Beverages", description: "Refreshing juice blend made from organic fruits and vegetables, cold-pressed to preserve nutrients.",
+                img_url: "/assets/Cold-Pressed Juice.jpg", price: "$7.99"
+            },
+            {
+                title: "Artisan Cheese Selection", category: "Dairy", description: "A curated selection of handcrafted cheeses from small-batch producers around the world.",
+                img_url: "/assets/Artisan Cheese Selection.jpg", price: "$24.99"
+            },
+            {
+                title: "Artisan Sourdough Bread", category: "Bakery", description: "Handcrafted sourdough bread made with traditional fermentation methods and organic flour.",
+                img_url: "/assets/Artisan Sourdough Bread.jpg", price: "$8.49"
+            },
+        ]
+
+        document.getElementById('all').click();
+        function filterProducts(category) {
+            document.querySelectorAll('button').forEach(btn => {
+                btn.classList.remove('bg-burgundy', 'text-white');
+                btn.classList.add('bg-white', 'text-gray-700', 'hover:bg-gray-200');
+            });
+
+            const activeButton = document.querySelector(`button[onclick*="${category}"]`);
+            if (activeButton) {
+                activeButton.classList.remove('bg-white', 'text-gray-700', 'hover:bg-gray-200');
+                activeButton.classList.add('bg-[var(--mainColor)]', 'text-white');
+            }
+
+            const allProducts = document.querySelector('#product');
+            allProducts.innerHTML = ""; // مسح المنتجات القديمة
+
+            data.forEach(product => {
+                if (category === 'all' || product.category.toLowerCase() === category) {
+                    const productElement = document.createElement('div');
+                    productElement.classList.add('product', 'p-4', 'border', 'rounded-lg', 'shadow');
+                    productElement.innerHTML = `
+                <div
+                    class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:-translate-y-2">
+                    <div class="h-64 overflow-hidden"><img
+                            src="${product.img_url}" alt="${product.title}"
+                            class="w-full h-full object-cover"></div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-playfair text-xl font-semibold">${product.title}</h3><span
+                                class="bg-gray-100 text-burgundy px-2 py-1 rounded text-xs font-inter">${product.category}</span>
+                        </div>
+                        <p class="font-inter text-gray-600 mb-4">${product.description}</p>
+                        <div class="flex justify-between items-center"><span
+                                class="font-inter font-medium text-burgundy">${product.price}</span>
+                                <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 h-10 px-4 py-2 bg-burgundy hover:bg-burgundy/90 text-white">Add
+                                to Cart</button>
+                                </div>
+                    </div>
+                </div>
+            `;
+                    allProducts.appendChild(productElement);
+                }
+            });
+        }
+
+    </script>
+
+</body>
+
+</html>
